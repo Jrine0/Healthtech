@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = [
+  "contracts/health_token",
+  "contracts/identity",
+  "contracts/match_record",
+  "contracts/proof_of_honor",
+  "contracts/rewards",
+]
+
+[workspace.dependencies]
+soroban-sdk = { version = "21.0.0", features = ["testutils"] }
